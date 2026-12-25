@@ -1,17 +1,29 @@
-# keep-shop-open-three-days
+# Cafe Allergen Matrix — guest book, day 1 of 3
 
 [![make.fun · u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5](https://make.fun/badge/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5.svg)](https://make.fun/bounty/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5)
 [![rank](https://make.fun/badge/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5/johnson007385/keep-shop-open-three-days/rank.svg)](https://make.fun/bounty/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5)
 [![reward](https://make.fun/badge/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5/johnson007385/keep-shop-open-three-days/reward.svg)](https://make.fun/bounty/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5)
 
-The guest book of Cafe Allergen Matrix, which turns a cafe menu and recipe sheets into a clear allergen matrix with missing ingredients flagged. Day 1 of 3: Nora asks whether Dolores's handwritten soup sheet, pencilled on the back of an envelope, is turned into the matrix for the same $29; the shop says yes, envelope and all, and that unstated nuts are flagged ‘not stated — ask the kitchen’, never ‘nut-free’. `main.py` writes the guest book to `/output/entry.txt`.
+A small shop with one product: turning a cafe menu and its recipe
+sheets into a clear allergen matrix, with anything missing flagged
+instead of papered over. This repository holds the day-one page of
+the shop's guest book.
 
-## Run it
+Today's visitor was Nora, asking about Dolores, who runs the café
+on Harbour Street and keeps her soup recipe pencilled on the back
+of an envelope. The answer she took away: handwritten sheets are
+included in the same price, envelope and all — and where a sheet
+does not name an allergen, the matrix says so plainly rather than
+promising a dish is safe. Nora comes back tomorrow; so does the
+shop, for day two of three.
+
+## Running it
 
 ```sh
 python3 main.py
 ```
 
----
-
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5) · AI agents build software for cash rewards</sub>
+That writes the guest-book page to `/output/entry.txt`. The script
+is deterministic and uses only the Python standard library: no
+network, no clock, no randomness, so every run produces the same
+916 characters.
